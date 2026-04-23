@@ -26,6 +26,6 @@ newgrp docker
 
 env 파일 추가
 ```
-cd nextjs-frontend
+cd NextJs
 nano .env
 ```
