@@ -29,3 +29,34 @@ env 파일 추가
 cd NextJs
 nano .env
 ```
+
+EC2 보안 그룹 설정 (인바운드 규칙 추가)
+- 3000 port 등..
+
+docker-compose 사용 배포
+개발)
+```
+docker-compose --profile dev up
+# 로그 확인
+docker-compose logs -f nextjs-dev
+# 서버 중지
+docker-compose --profile dev down
+```
+
+프로덕션)
+```
+docker-compose --profile prod up -d
+
+# 로그 확인
+docker-compose logs -f nextjs-prod
+
+# 컨테이너 상태 확인
+docker-compose ps
+```
+
+배포 업데이트 시
+```
+git pull origin master
+docker-compose --profile prod down
+docker-compose --profile prod up -d --build
+```
