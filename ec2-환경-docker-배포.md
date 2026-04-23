@@ -15,3 +15,6 @@ sudo systemctl enable docker
 sudo usermod -aG docker $USER
 newgrp docker
 ```
+
+필요시) Git 설치 (git --version 으로 확인)
+`sudo apt-get install git -y`
